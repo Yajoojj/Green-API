@@ -1,0 +1,373 @@
+/* Início conteúdo Home */
+.homeContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* Card do mapa resumo */
+.mapSummaryCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  margin-top: 6rem;
+  margin-bottom: 2rem;
+  padding: 2rem;
+  background-color: var(--fourth-color-alpha);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  border: solid 1px var(--secondary-color);
+  border-radius: 0.5rem;
+}
+
+.mapSummaryCard .title {
+  font-family: "Poppins";
+  color: var(--secondary-color);
+  text-align: center;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.viewFullMapLink {
+  color: #28a745;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 8px 16px;
+  border: 2px solid #28a745;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.viewFullMapLink:hover {
+  background-color: #28a745;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.mapPreview {
+  width: 100%;
+  height: 400px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Card principal com a lista de amostras */
+.homeContent .listSamplesCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  margin-top: 2rem;
+  margin-bottom: 6rem;
+  padding: 2rem;
+  background-color: var(--fourth-color-alpha);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  border: solid 1px var(--secondary-color);
+  border-radius: 0.5rem;
+}
+
+/* Título principal */
+.homeContent .listSamplesCard .title {
+  font-family: "Poppins";
+  color: var(--secondary-color);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Grid de amostras - Layout moderno */
+.homeContent .listSamplesCard .samples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+  justify-content: center;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* Card individual da amostra */
+.sampleCard {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  padding: 1.2rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(34, 197, 94, 0.1);
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sampleCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(34, 197, 94, 0.15);
+  border-color: rgba(34, 197, 94, 0.3);
+}
+
+/* Imagem das amostras */
+.sampleImg {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  background: #f8f9fa;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sampleImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.sampleImg img:hover {
+  transform: scale(1.05);
+}
+
+/* Informações da amostra */
+.sampleInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Código da amostra */
+.sampleCode {
+  color: var(--primary-color);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  text-align: center;
+  padding: 0.4rem;
+  background: linear-gradient(45deg, rgba(34, 197, 94, 0.1), rgba(34, 197, 94, 0.05));
+  border-radius: 6px;
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+/* Informações destacadas */
+.highlightInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.infectionLevel, .affectedArea {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border-left: 3px solid var(--primary-color);
+}
+
+.label {
+  font-weight: 600;
+  color: #495057;
+  font-size: 0.9rem;
+}
+
+.badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.badge.leve {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.badge.moderado,
+.badge.moderada,
+.badge.medio,
+.badge.media {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+.badge.grave,
+.badge.severo,
+.badge.severa,
+.badge.alto,
+.badge.alta {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.percentage {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--primary-color);
+  padding: 0.3rem 0.6rem;
+  background: rgba(34, 197, 94, 0.1);
+  border-radius: 6px;
+}
+
+/* Informações secundárias */
+.secondaryInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.infoLabel {
+  font-size: 0.9rem;
+}
+
+/* Botões de ação */
+.actionButtons {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.btnEdit, .btnDel {
+  flex: 1;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.btnEdit {
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  color: white;
+}
+
+.btnEdit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.btnDel {
+  background: linear-gradient(45deg, #dc3545, #c82333);
+  color: white;
+}
+
+.btnDel:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}
+
+/* Responsividade */
+@media (max-width: 1200px) {
+  .homeContent .listSamplesCard {
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  .homeContent .listSamplesCard .samples {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .sampleCard {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .homeContent .listSamplesCard {
+    width: 100%;
+    padding: 1rem;
+    margin-top: 1rem;
+  }
+
+  .homeContent .listSamplesCard .title {
+    margin-top: 4rem;
+  }
+
+  .homeContent .listSamplesCard .samples {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .sampleCard {
+    min-height: 340px;
+    padding: 1rem;
+  }
+
+  .sampleCode {
+    font-size: 1rem;
+  }
+
+  .highlightInfo {
+    gap: 0.6rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .infectionLevel, .affectedArea {
+    padding: 0.5rem;
+  }
+
+  .actionButtons {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .btnEdit, .btnDel {
+    padding: 0.6rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .homeContent .listSamplesCard .samples {
+    padding: 0;
+  }
+
+  .sampleCard {
+    margin: 0 0.5rem;
+    min-height: 320px;
+    padding: 0.8rem;
+  }
+
+  .sampleImg {
+    height: 140px;
+  }
+
+  .sampleCode {
+    font-size: 0.9rem;
+  }
+}
+/* Fim conteúdo Home */
